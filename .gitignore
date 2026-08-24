@@ -1,0 +1,16 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.log
+chromedriver
+geckodriver
+.DS_Store
+config.local.properties
